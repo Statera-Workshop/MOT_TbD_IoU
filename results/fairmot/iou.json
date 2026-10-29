@@ -1,0 +1,77 @@
+{
+ "tracker": "iou",
+ "run": "kittimots_fairmot",
+ "source": "kittimots",
+ "split": "val",
+ "detections": {
+  "version": "fairmot",
+  "weights": "/home/minsoogo/Physical_AI/projects/dev3_mot_det_wide/runs/fairmot/fairmot_kittimots_e030.pth",
+  "source": "kittimots",
+  "split": "val",
+  "input": "1216x384",
+  "conf": 0.05,
+  "classes": [
+   "car",
+   "pedestrian"
+  ],
+  "family": "JDT",
+  "det_ms_median": 8.230314997490495,
+  "det_ms_p95": 8.248419006122276,
+  "note": "embeddings from the network id head (no separate ReID)"
+ },
+ "tracker_ms": {
+  "median": 0.06687900167889893,
+  "p95": 0.21366399596445262,
+  "frames": 2981
+ },
+ "detector_ms": {
+  "median": 8.230315208435059,
+  "p95": 8.248418807983398
+ },
+ "reid_ms": null,
+ "score_thr": null,
+ "causal_check": "OK",
+ "per_class": {
+  "car": {
+   "HOTA": 0.47552607950069015,
+   "DetA": 0.41228330118360784,
+   "AssA": 0.5500957716458942,
+   "LocA": 0.8532813744586831,
+   "MOTA": 0.47714534811309006,
+   "MOTP": 0.8348767996349223,
+   "IDF1": 0.5789430017423048,
+   "IDSW": 99,
+   "Frag": 82,
+   "GT_IDs": null,
+   "CLR_TP": 3977,
+   "CLR_FN": 4052,
+   "CLR_FP": 47
+  },
+  "pedestrian": {
+   "HOTA": 0.12298350895952598,
+   "DetA": 0.14787232132286132,
+   "AssA": 0.10390802230626262,
+   "LocA": 0.787051115568114,
+   "MOTA": 0.1431132357334927,
+   "MOTP": 0.7427140813194738,
+   "IDF1": 0.1426129426129426,
+   "IDSW": 109,
+   "Frag": 106,
+   "GT_IDs": null,
+   "CLR_TP": 668,
+   "CLR_FN": 2679,
+   "CLR_FP": 80
+  }
+ },
+ "mean": {
+  "HOTA": 0.29925479423010803,
+  "DetA": 0.2800778112532346,
+  "AssA": 0.3270018969760784,
+  "LocA": 0.8201662450133986,
+  "MOTA": 0.31012929192329136,
+  "MOTP": 0.7887954404771981,
+  "IDF1": 0.36077797217762375,
+  "IDSW": 208,
+  "Frag": 188
+ }
+}
